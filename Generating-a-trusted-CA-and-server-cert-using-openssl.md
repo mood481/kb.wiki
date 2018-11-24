@@ -1,5 +1,3 @@
-## Generating a trusted CA and server cert using openssl
-
 Steps to create a CA, a server cert and a client cert.
 
 1. Setup & Configuration 
