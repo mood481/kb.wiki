@@ -2,7 +2,7 @@
 ()
 
 ## Pre-requisites
-Concepts and terms to must manage: OOP (Object-Oriented Programming), Inheritance, Composition, Polymorphism, Class, Object, Interface, Method, Member, Scope: private / protected / public, Model, Controller, Service...
+Concepts and terms that you should know very well: OOP (Object-Oriented Programming), Inheritance, Composition, Polymorphism, Class, Object, Interface, Method, Member, Scope: private / protected / public, Model, Controller, Service...
 
 ## Rules
 Code must be typed in English, including comments.
