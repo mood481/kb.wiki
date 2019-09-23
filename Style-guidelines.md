@@ -1,6 +1,3 @@
-# Abstract
-()
-
 ## Pre-requisites
 Concepts and terms that you should know very well: OOP (Object-Oriented Programming), Inheritance, Composition, Polymorphism, Class, Object, Interface, Method, Member, Scope: private / protected / public, Model, Controller, Service...
 
