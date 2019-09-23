@@ -3,7 +3,7 @@
 ## Development
 
 * [Resources](Resources)
-* [Style guidelines)(Style-guidelines)
+* [Style guidelines](Style-guidelines)
 
 
 ### Security
