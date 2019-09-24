@@ -26,3 +26,4 @@
 * Visual Studio - https://visualstudio.microsoft.com
 * WebStorm - https://www.jetbrains.com/webstorm/download
 * PyCharm - https://www.jetbrains.com/pycharm/download
+* Atom - https://atom.io/
