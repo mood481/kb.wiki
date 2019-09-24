@@ -4,7 +4,6 @@
 * Docker - https://docs.docker.com/
 
 ## Javascript
-
 * node + npm (and yarn) - [intro](https://nodejs.dev/introduction-to-nodejs/)
 * Typescript - [docs](https://www.typescriptlang.org/docs/home.html) 
 
@@ -22,3 +21,8 @@
 * GraphQL
 * ORM / ODM
 * Serverless
+
+## IDEs
+* Visual Studio - https://visualstudio.microsoft.com
+* WebStorm - https://www.jetbrains.com/webstorm/download
+* PyCharm - https://www.jetbrains.com/pycharm/download
