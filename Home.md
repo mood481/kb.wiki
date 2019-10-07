@@ -4,6 +4,7 @@
 
 * [Resources](Resources)
 * [Style guidelines](Style-guidelines)
+* [Git guidelines](Git-guidelines)
 
 
 ### Security
