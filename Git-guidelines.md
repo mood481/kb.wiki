@@ -72,3 +72,7 @@ Related information about related issue or ticket could be added here, e.g., `Re
 ## Footers
 
 [Check spec for options and details](https://www.conventionalcommits.org/en/v1.0.0/#specification)
+
+## Jetbrains plugin
+
+* https://plugins.jetbrains.com/plugin/13389-conventional-commit
