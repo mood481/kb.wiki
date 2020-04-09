@@ -26,16 +26,42 @@ Always, we work in a development branch, never in master or releases branches (u
 We prefer the rebase-workflow, specially for not-small teams. This means you should use `git fetch` followed by `git rebase` rather than `git pull` (or you can use `git pull --rebase`). 
 
 # Commit Messages
-All commit messages must be compliant and fit next structure:
+We adopt semantinc commits format according to conventionalcommits.org specification.
 
-1. Mandatory summary at first line: 
-* Type of commit: A starting imperative word (a verb) followed by colon: "Add: ...", "Fix: ...", "Drop: ..."
-* A short sentence explaining what the commit does: "Add: billing info to contacts ..."
-* The related component if necessary, wrapped in square brackets to the end of sentence: "Add: validations for financial data [contacts]..."
-* Adding the related issue and action to perform over it, wrapped in brackets to the end of first line: "Fix: wrong column type [notifications] (resolves #311)"
+## General structure
+```
+<type>[optional scope]: <description>
 
-2. Optional body after a blank line:
-* Body is mandatory if commit is incomplete, so it's a work in progress. In this case, body starting with `WIP` acronym and necessary info: for instance, the involved issue or task and the pending items.
-* The body is written in prose, with full paragraphs.
-* The body explains: i) why and how the change was made; ii) any manual testing you did in addition to running the automated tests, iii) any aspects of the commit that you think are questionable and you’d like special attention applied to.
-* If commit is related to any issue, includes here the action and number (see sample above) in last line.
+[optional body]
+
+[optional footer(s)]
+```
+
+## First line
+A commit messages starts with a mandatory first line.
+
+* Type of commit (mandatory): 
+  
+   Type is the first word of commit messge and it consists of a allowed noun (see list below) followed by the optional scope, optional !, and mandatory colon and space
+  * `feat:` commit adds a new feature
+  * `fix:` commit represents a bug fix
+  * `chore:` 
+  * `build:`
+  * `ci:`
+  * `docs:`
+  * other words: `style:`, `refactor:`, `perf:`, `test:`
+
+* Scope (optional):
+ 
+  A scope consist of a noun describing a section of the codebase surrounded by parenthesis, e.g., `fix(contacts):`
+
+* Breaking flag `!` (optional):
+
+  If commit adds a breaking API changes (major version is updated) this flag can be used (see lower to othr option)
+
+* Description (mandatory)
+
+  A short summary of the code changes, e.g., fix: array parsing issue when multiple spaces were contained in string.
+
+## Body
+
