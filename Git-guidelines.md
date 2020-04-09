@@ -57,11 +57,18 @@ A commit messages starts with a mandatory first line.
 
 * Breaking flag `!` (optional):
 
-  If commit adds a breaking API changes (major version is updated) this flag can be used (see lower to othr option)
+  If commit adds a breaking API changes (major version is updated) this flag can be used ([see spec for more details](https://www.conventionalcommits.org/en/v1.0.0/#specification))
 
 * Description (mandatory)
 
-  A short summary of the code changes, e.g., fix: array parsing issue when multiple spaces were contained in string.
+  A short summary of the code changes, e.g., `fix: array parsing issue when multiple spaces were contained in string.`
 
 ## Body
 
+A free-form body may be provided after the first line, providing additional contextual information about the code changes. The body must begin one blank line after the description.
+
+Related information about related issue or ticket could be added here, e.g., `Resolves issue #45`.
+
+## Footers
+
+[Check spec for options and details](https://www.conventionalcommits.org/en/v1.0.0/#specification)
