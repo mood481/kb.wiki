@@ -26,7 +26,7 @@ Always, we work in a development branch, never in master or releases branches (u
 We prefer the rebase-workflow, specially for not-small teams. This means you should use `git fetch` followed by `git rebase` rather than `git pull` (or you can use `git pull --rebase`). 
 
 # Commit Messages
-We adopt semantinc commits format according to conventionalcommits.org specification.
+We adopt semantic commits format according to conventionalcommits.org specification.
 
 ## General structure
 ```
