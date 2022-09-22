@@ -6,6 +6,9 @@
 * [Style guidelines](Style-guidelines)
 * [Git guidelines](Git-guidelines)
 
+## Devops
 
-### Security
+* [Debian with git and docker](debian-init-git-docker)
+
+## Security
 * [Generating a trusted CA and server cert using openssl](Generating-a-trusted-CA-and-server-cert-using-openssl)
